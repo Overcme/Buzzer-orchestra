@@ -123,3 +123,4 @@ https://github.com/user-attachments/assets/2a127d88-3ee5-4c89-8d68-fed89d4112da
   Готовый однонотный синтезатор:
   <img width="1832" height="1031" alt="image" src="https://github.com/user-attachments/assets/5d14e3c9-7d1f-4b3f-ae9e-1735ea01cf1e" />
 </details>
+🦉
